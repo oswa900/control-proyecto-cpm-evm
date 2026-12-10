@@ -1,0 +1,57 @@
+{
+  "proyecto": "Celda de soldadura robotizada, línea 3 (caso ficticio)",
+  "inicio": "2026-07-06",
+  "presupuesto_BAC": 666000.0,
+  "moneda": "USD",
+  "duracion_plan_dias_habiles": 150.0,
+  "fin_plan": "2027-02-09",
+  "fecha_compromiso": "2027-02-12",
+  "ruta_critica": [
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T06",
+    "T08",
+    "T10",
+    "T13",
+    "T14",
+    "T15",
+    "T17",
+    "T18",
+    "T20",
+    "T22",
+    "T23"
+  ],
+  "montecarlo": {
+    "corridas": 10000,
+    "prob_terminar_en_fecha_plan": 0.1,
+    "prob_terminar_en_fecha_compromiso": 0.2008,
+    "percentiles": {
+      "P10": "2027-02-10",
+      "P50": "2027-02-23",
+      "P80": "2027-03-03",
+      "P90": "2027-03-09",
+      "P95": "2027-03-11"
+    }
+  },
+  "corte": {
+    "fecha": "2026-12-04",
+    "avance_planeado_pct": 86.48,
+    "avance_real_pct": 80.39,
+    "PV": 575933.33,
+    "EV": 535400.0,
+    "AC": 560963.0,
+    "SV": -40533.33,
+    "CV": -25563.0,
+    "SPI": 0.93,
+    "CPI": 0.954,
+    "SPI_t": 0.891,
+    "TCPI": 1.243,
+    "atraso_dias_habiles": 11.8,
+    "EAC_CPI": 697798.58,
+    "EAC_CPI_SPI": 708157.94,
+    "fin_pronosticado_mismo_ritmo": "2027-03-08",
+    "fin_pronosticado_resto_segun_plan": "2027-02-25"
+  }
+}

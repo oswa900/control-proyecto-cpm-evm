@@ -1,0 +1,24 @@
+id,nombre,fase,duracion,inicio_temprano,fin_temprano,inicio_tardio,fin_tardio,holgura_total,holgura_libre,critica,presupuesto,fecha_inicio,fecha_fin
+T01,Arranque del proyecto,Planeación,0.0,0.0,0.0,0.0,0.0,0.0,0.0,sí,0,2026-07-06,2026-07-06
+T02,Especificación técnica de la celda,Planeación,10.0,0.0,10.0,0.0,10.0,0.0,0.0,sí,18000,2026-07-06,2026-07-17
+T03,Cotización y selección del integrador,Planeación,15.0,10.0,25.0,10.0,25.0,0.0,0.0,sí,12000,2026-07-20,2026-08-07
+T04,Orden de compra del robot y equipos,Planeación,5.0,25.0,30.0,28.0,33.0,3.0,0.0,no,4000,2026-08-10,2026-08-14
+T05,Diseño mecánico de la celda,Diseño,20.0,25.0,45.0,25.0,45.0,0.0,0.0,sí,45000,2026-08-10,2026-09-04
+T06,Diseño de herramentales de soldadura,Diseño,15.0,45.0,60.0,45.0,60.0,0.0,0.0,sí,30000,2026-09-07,2026-09-28
+T07,Diseño eléctrico y de seguridad,Diseño,12.0,45.0,57.0,48.0,60.0,3.0,3.0,no,22000,2026-09-07,2026-09-23
+T08,Revisión de diseño,Diseño,3.0,60.0,63.0,60.0,63.0,0.0,0.0,sí,6000,2026-09-29,2026-10-01
+T09,Fabricación y entrega del robot,Fabricación,50.0,30.0,80.0,33.0,83.0,3.0,3.0,no,180000,2026-08-17,2026-10-26
+T10,Fabricación de herramentales,Fabricación,20.0,63.0,83.0,63.0,83.0,0.0,0.0,sí,95000,2026-10-02,2026-10-29
+T11,Fabricación de tableros eléctricos,Fabricación,15.0,63.0,78.0,78.0,93.0,15.0,15.0,no,40000,2026-10-02,2026-10-22
+T12,Adecuación del piso y servicios,Fabricación,12.0,30.0,42.0,71.0,83.0,41.0,41.0,no,35000,2026-08-17,2026-09-01
+T13,Instalación mecánica,Instalación,10.0,83.0,93.0,83.0,93.0,0.0,0.0,sí,38000,2026-10-30,2026-11-12
+T14,Instalación eléctrica,Instalación,8.0,93.0,101.0,93.0,101.0,0.0,0.0,sí,26000,2026-11-13,2026-11-25
+T15,Programación del robot,Instalación,15.0,101.0,116.0,101.0,116.0,0.0,0.0,sí,32000,2026-11-26,2026-12-16
+T16,Validación de seguridad,Instalación,5.0,101.0,106.0,111.0,116.0,10.0,10.0,no,10000,2026-11-26,2026-12-02
+T17,Prueba en seco y ajuste,Validación,8.0,116.0,124.0,116.0,124.0,0.0,0.0,sí,15000,2026-12-17,2026-12-30
+T18,Corrida de prueba y estudios de capacidad,Validación,8.0,124.0,132.0,124.0,132.0,0.0,0.0,sí,18000,2027-01-04,2027-01-13
+T19,Corrida a la tasa del cliente (run at rate),Validación,3.0,132.0,135.0,137.0,140.0,5.0,5.0,no,12000,2027-01-14,2027-01-18
+T20,Documentación PPAP,Validación,8.0,132.0,140.0,132.0,140.0,0.0,0.0,sí,14000,2027-01-14,2027-01-25
+T21,Capacitación de operadores,Validación,8.0,124.0,132.0,132.0,140.0,8.0,8.0,no,9000,2027-01-04,2027-01-13
+T22,Aprobación PPAP del cliente,Validación,10.0,140.0,150.0,140.0,150.0,0.0,0.0,sí,5000,2027-01-26,2027-02-09
+T23,Inicio de producción (SOP),Validación,0.0,150.0,150.0,150.0,150.0,0.0,0.0,sí,0,2027-02-09,2027-02-09

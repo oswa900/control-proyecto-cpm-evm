@@ -1,0 +1,24 @@
+id,nombre,fase,predecesoras,optimista,probable,pesimista,presupuesto,responsable
+T01,Arranque del proyecto,Planeación,,0,0,0,0,Gerencia de proyecto
+T02,Especificación técnica de la celda,Planeación,T01,8,10,15,18000,Ingeniería de manufactura
+T03,Cotización y selección del integrador,Planeación,T02,10,15,25,12000,Compras
+T04,Orden de compra del robot y equipos,Planeación,T03,3,5,8,4000,Compras
+T05,Diseño mecánico de la celda,Diseño,T03,15,20,30,45000,Integrador
+T06,Diseño de herramentales de soldadura,Diseño,T05,10,15,25,30000,Integrador
+T07,Diseño eléctrico y de seguridad,Diseño,T05,8,12,18,22000,Integrador
+T08,Revisión de diseño,Diseño,T06;T07,2,3,5,6000,Ingeniería de manufactura
+T09,Fabricación y entrega del robot,Fabricación,T04,40,50,75,180000,Proveedor del robot
+T10,Fabricación de herramentales,Fabricación,T08,15,20,30,95000,Integrador
+T11,Fabricación de tableros eléctricos,Fabricación,T08,10,15,20,40000,Integrador
+T12,Adecuación del piso y servicios,Fabricación,T04,10,12,20,35000,Mantenimiento
+T13,Instalación mecánica,Instalación,T09;T10;T12,8,10,15,38000,Integrador
+T14,Instalación eléctrica,Instalación,T11;T13,5,8,12,26000,Integrador
+T15,Programación del robot,Instalación,T14,10,15,25,32000,Integrador
+T16,Validación de seguridad,Instalación,T14,3,5,8,10000,Seguridad e higiene
+T17,Prueba en seco y ajuste,Validación,T15;T16,5,8,15,15000,Ingeniería de manufactura
+T18,Corrida de prueba y estudios de capacidad,Validación,T17,5,8,12,18000,Calidad
+T19,Corrida a la tasa del cliente (run at rate),Validación,T18,2,3,5,12000,Producción
+T20,Documentación PPAP,Validación,T18,5,8,12,14000,Calidad
+T21,Capacitación de operadores,Validación,T17,5,8,10,9000,Producción
+T22,Aprobación PPAP del cliente,Validación,T19;T20;T21,5,10,20,5000,Calidad
+T23,Inicio de producción (SOP),Validación,T22,0,0,0,0,Gerencia de proyecto

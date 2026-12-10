@@ -1,0 +1,24 @@
+id,nombre,duracion_media_pert,indice_criticidad,sensibilidad_spearman
+T03,Cotización y selección del integrador,15.8333,1.0,0.3651
+T22,Aprobación PPAP del cliente,10.8333,1.0,0.3488
+T15,Programación del robot,15.8333,1.0,0.3481
+T09,Fabricación y entrega del robot,52.5,0.3329,0.2897
+T10,Fabricación de herramentales,20.8333,0.6671,0.2393
+T05,Diseño mecánico de la celda,20.8333,0.6671,0.238
+T17,Prueba en seco y ajuste,8.6667,1.0,0.2362
+T06,Diseño de herramentales de soldadura,15.8333,0.5781,0.2148
+T20,Documentación PPAP,8.1667,1.0,0.1884
+T14,Instalación eléctrica,8.1667,1.0,0.1854
+T18,Corrida de prueba y estudios de capacidad,8.1667,1.0,0.1818
+T02,Especificación técnica de la celda,10.5,1.0,0.1629
+T13,Instalación mecánica,10.5,1.0,0.1471
+T04,Orden de compra del robot y equipos,5.1667,0.3329,0.0461
+T08,Revisión de diseño,3.1667,0.6671,0.0454
+T07,Diseño eléctrico y de seguridad,12.3333,0.089,0.0106
+T21,Capacitación de operadores,7.8333,0.0,0.0094
+T12,Adecuación del piso y servicios,13.0,0.0,0.0072
+T01,Arranque del proyecto,0.0,1.0,0.0
+T23,Inicio de producción (SOP),0.0,1.0,0.0
+T11,Fabricación de tableros eléctricos,15.0,0.0,-0.0031
+T19,Corrida a la tasa del cliente (run at rate),3.1667,0.0,-0.0082
+T16,Validación de seguridad,5.1667,0.0,-0.0105
