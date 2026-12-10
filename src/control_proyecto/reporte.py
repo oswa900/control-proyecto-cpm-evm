@@ -103,7 +103,9 @@ def escribir(a: Analisis, salida: str | Path, excel: bool = True, png: bool = Tr
         con_indice = df.index.name == "id"
         _redondear(df).to_csv(salida / f"{nombre}.csv", index=con_indice, lineterminator="\n")
     (salida / "resumen.json").write_text(
-        json.dumps(a.resumen(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        json.dumps(a.resumen(), ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
     if excel:
         _excel(a, tablas, salida / "reporte_proyecto.xlsx")
